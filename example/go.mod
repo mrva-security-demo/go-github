@@ -1,6 +1,6 @@
 module github.com/google/go-github/v81/example
 
-go 1.24.0
+go 1.25.0
 
 require (
 	github.com/ProtonMail/go-crypto v1.3.0
@@ -10,7 +10,7 @@ require (
 	github.com/google/go-github/v81 v81.0.0
 	github.com/sigstore/sigstore-go v0.6.1
 	golang.org/x/crypto v0.47.0
-	golang.org/x/term v0.39.0
+	golang.org/x/term v0.41.0
 	google.golang.org/appengine v1.6.8
 )
 
@@ -90,7 +90,7 @@ require (
 	golang.org/x/mod v0.31.0 // indirect
 	golang.org/x/net v0.48.0 // indirect
 	golang.org/x/sync v0.19.0 // indirect
-	golang.org/x/sys v0.40.0 // indirect
+	golang.org/x/sys v0.42.0 // indirect
 	golang.org/x/text v0.33.0 // indirect
 	google.golang.org/genproto/googleapis/api v0.0.0-20240520151616-dc85e6b867a5 // indirect
 	google.golang.org/protobuf v1.34.2 // indirect
